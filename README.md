@@ -1,4 +1,4 @@
-# Groqbot: fast personal assistant on DeepSeek Harness + Groq
+# Groqbot(now called JevBot cause its model agnostic): fast personal assistant on DeepSeek Harness + Groq(currently using Deepseek for now)
 
 Groq model: `qwen/qwen3.8-27b` (only). Runs as a custom `dsh` profile (`groqbot`) with:
 
